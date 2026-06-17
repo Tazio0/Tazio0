@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Tazio Petersen
 
-<!--
-**Tazio0/Tazio0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Development student at WeThinkCode_ in Cape Town, focused on backend development, cloud, and cybersecurity.
 
-Here are some ideas to get you started:
+I'm currently building **ThreatWatch**, a cybersecurity-focused threat intelligence dashboard that works with public threat feeds, backend APIs, PostgreSQL, Docker, and automated tests.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm focused on
+
+- Backend development with Python, FastAPI, Java, and SQL
+- Cybersecurity fundamentals and threat intelligence
+- Testing, clean project structure, and maintainable code
+- Docker, Linux, Git, and developer workflows
+- Building portfolio projects that prove real-world ability
+
+## Featured Project
+
+### ThreatWatch
+
+ThreatWatch is a cybersecurity-focused threat intelligence dashboard built with Python, FastAPI, PostgreSQL, Docker, and Pytest.
+
+It demonstrates:
+- Public threat feed processing
+- Backend API design
+- Database integration
+- Discord alert notifications
+- Testing with Pytest
+- Environment-based configuration
+- Security-focused project documentation
+
+Repository: https://github.com/Tazio0/threatwatch
+
+## Tech I'm working with
+
+Python · Java · FastAPI · PostgreSQL · SQLAlchemy · Pytest · Docker · Git · Linux · GitHub
+
+## Current goal
+
+I'm building a portfolio that proves I can design, build, test, document, and explain real software systems.
