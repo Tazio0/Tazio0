@@ -1,57 +1,38 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Tazio Petersen — Backend, Cybersecurity, Cloud" width="100%">
-
-<br>
-
-<a href="https://github.com/Tazio0/threatwatch"><img src="https://img.shields.io/badge/Featured%20project-ThreatWatch-39D98A?style=for-the-badge&labelColor=07111F" alt="ThreatWatch"></a>
-<a href="https://github.com/Tazio0"><img src="https://img.shields.io/badge/GitHub-Tazio0-5EA7FF?style=for-the-badge&labelColor=07111F&logo=github" alt="GitHub"></a>
+<img src="./assets/profile-banner.svg" alt="Tazio Petersen" width="100%">
 
 </div>
 
-## About me
+## About
 
-I'm a Software Development student at **WeThinkCode_** in Cape Town, focused on backend engineering, cloud systems, and cybersecurity.
+I'm a Software Development student at **WeThinkCode_** in Cape Town, focused on backend development, cybersecurity, and cloud systems.
 
-I like building software that is secure, testable, and clear enough for someone else to understand and maintain.
+I build software that is secure, testable, and clear.
 
-## What I'm building
+## Featured project
 
 ### [ThreatWatch](https://github.com/Tazio0/threatwatch)
 
-A cybersecurity threat intelligence dashboard built with:
+A threat intelligence dashboard built with Python, FastAPI, PostgreSQL, Docker, and Pytest.
 
-| Backend | Data and infrastructure | Quality |
-|---|---|---|
-| Python · FastAPI | PostgreSQL · SQLAlchemy | Pytest |
-| REST APIs | Docker · Linux | Security-focused docs |
-| Threat-feed processing | Discord alerts | Environment-based config |
+It includes public threat-feed processing, backend APIs, Discord alerts, automated tests, and security-focused documentation.
 
 ## Current focus
 
-- Backend development with Python, Java, FastAPI, and SQL
-- Cybersecurity fundamentals and threat intelligence
+- Backend systems
+- Cybersecurity and threat intelligence
 - Cloud and containerised development
-- Testing and maintainable project structure
-- Linux, Git, and developer workflows
+- Testing and maintainable code
+- Linux and developer workflows
 
-## Toolkit
+## Tools
 
-<p>
-<img src="https://img.shields.io/badge/Python-07111F?style=flat-square&logo=python&logoColor=39D98A" alt="Python">
-<img src="https://img.shields.io/badge/Java-07111F?style=flat-square&logo=openjdk&logoColor=5EA7FF" alt="Java">
-<img src="https://img.shields.io/badge/FastAPI-07111F?style=flat-square&logo=fastapi&logoColor=39D98A" alt="FastAPI">
-<img src="https://img.shields.io/badge/PostgreSQL-07111F?style=flat-square&logo=postgresql&logoColor=5EA7FF" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Docker-07111F?style=flat-square&logo=docker&logoColor=5EA7FF" alt="Docker">
-<img src="https://img.shields.io/badge/Linux-07111F?style=flat-square&logo=linux&logoColor=EAF2F8" alt="Linux">
-<img src="https://img.shields.io/badge/Git-07111F?style=flat-square&logo=git&logoColor=F28B66" alt="Git">
-</p>
+Python · Java · FastAPI · PostgreSQL · SQLAlchemy · Pytest · Docker · Git · Linux
 
-## How I work
+## Approach
 
-I take projects from idea to something that can be built, tested, documented, and explained clearly.
-
-My goal is to build a portfolio that shows practical engineering ability across backend systems, security, and cloud-oriented development.
+I like taking a project from idea to something that can be built, tested, documented, and explained clearly.
 
 <div align="center">
 
