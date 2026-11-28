@@ -4,6 +4,8 @@ I’m Tazio, a junior software developer based in Cape Town. I build APIs and Li
 
 ## Tech stack
 
+<img src="./assets/tech-stack.svg" alt="Monochrome illustrated map of my languages, backend, systems, and testing tools" width="100%">
+
 | Area | Technologies |
 | :--- | :--- |
 | **Languages** | Python · Java · TypeScript · SQL |

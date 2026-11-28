@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="178" viewBox="0 0 960 178" role="img" aria-labelledby="title desc">
+<title id="title">Technology stack</title><desc id="desc">Monochrome technical symbols for Python, Java, TypeScript, SQL, FastAPI, Node.js, PostgreSQL, SQLAlchemy, Linux, eBPF, Docker, Git, pytest, Vitest and GitHub Actions.</desc>
+<rect width="960" height="178" fill="#eeeeee"/>
+<g fill="none" stroke="#191919" stroke-width="2">
+<path d="M20 20h40v35H20zM27 28h26M27 36h26M27 44h16"/>
+<circle cx="108" cy="37" r="18"/><path d="M108 19v36M99 29h18M99 45h18"/>
+<path d="M163 20h38v36h-38zM171 29h22M171 38h18M171 47h14"/>
+<path d="M228 22h38M247 22v32M237 39l10 10 10-10"/>
+<path d="M293 22h38l-8 30h-30zM301 31h22M299 40h18"/>
+<circle cx="370" cy="38" r="17"/><path d="M353 38h34M370 21v34M362 31l16 14M378 31l-16 14"/>
+<ellipse cx="447" cy="27" rx="19" ry="7"/><path d="M428 27v22c0 9 38 9 38 0V27M428 38c0 9 38 9 38 0"/>
+<path d="M505 20h38v35h-38zM513 29h22M513 37h22M513 45h14"/>
+<path d="M579 20v36M590 20v36M568 29h34M568 47h34"/>
+<circle cx="645" cy="38" r="18"/><path d="M627 38h36M645 20v36M635 28l20 20"/>
+<rect x="696" y="22" width="40" height="32" rx="4"/><path d="M706 31h20M706 38h20M706 45h14"/>
+<circle cx="775" cy="38" r="18"/><path d="M761 28l14 10-14 10M789 28l-14 10 14 10"/>
+<path d="M836 22h34l8 12-8 20h-34l-8-20zM838 34h32"/>
+<path d="M912 20v36M901 29h22M901 47h22"/>
+</g>
+<g fill="#191919" font-family="Arial,Helvetica,sans-serif" font-size="11" text-anchor="middle">
+<text x="40" y="75">PY</text><text x="108" y="75">JAVA</text><text x="182" y="75">TS</text><text x="247" y="75">SQL</text><text x="312" y="75">API</text><text x="370" y="75">NODE</text><text x="447" y="75">DATA</text><text x="524" y="75">ORM</text><text x="585" y="75">LINUX</text><text x="645" y="75">eBPF</text><text x="716" y="75">DOCKER</text><text x="775" y="75">GIT</text><text x="849" y="75">TEST</text><text x="912" y="75">CI</text></g>
+<path d="M20 91h920" stroke="#a0a0a0"/>
+<g fill="#555" font-family="Arial,Helvetica,sans-serif" font-size="11" text-anchor="middle">
+<text x="40" y="116">Python</text><text x="108" y="116">Java</text><text x="182" y="116">TypeScript</text><text x="247" y="116">SQL</text><text x="312" y="116">FastAPI</text><text x="370" y="116">Node.js</text><text x="447" y="116">PostgreSQL</text><text x="524" y="116">SQLAlchemy</text><text x="585" y="116">Linux</text><text x="645" y="116">eBPF</text><text x="716" y="116">Docker</text><text x="775" y="116">Git</text><text x="849" y="116">pytest</text><text x="912" y="116">CI</text></g>
+<text x="20" y="157" fill="#191919" font-family="monospace" font-size="11" letter-spacing="1">LANGUAGES  /  BACKEND  /  SYSTEMS  /  QUALITY</text>
+<text x="940" y="157" fill="#555" font-family="monospace" font-size="11" text-anchor="end">01—14</text>
+</svg>
