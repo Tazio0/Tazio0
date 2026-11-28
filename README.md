@@ -1,8 +1,19 @@
-# Hey, I'm Tazio 👋
+<div align="center">
+
+<img src="./assets/profile-banner.svg" alt="Tazio Petersen — Backend, Cybersecurity, Cloud" width="100%">
+
+<br>
+
+<a href="https://github.com/Tazio0/threatwatch"><img src="https://img.shields.io/badge/Featured%20project-ThreatWatch-39D98A?style=for-the-badge&labelColor=07111F" alt="ThreatWatch"></a>
+<a href="https://github.com/Tazio0"><img src="https://img.shields.io/badge/GitHub-Tazio0-5EA7FF?style=for-the-badge&labelColor=07111F&logo=github" alt="GitHub"></a>
+
+</div>
+
+## About me
 
 I'm a Software Development student at **WeThinkCode_** in Cape Town, focused on backend engineering, cloud systems, and cybersecurity.
 
-I enjoy building software that is secure, testable, and useful in the real world.
+I like building software that is secure, testable, and clear enough for someone else to understand and maintain.
 
 ## What I'm building
 
@@ -10,14 +21,11 @@ I enjoy building software that is secure, testable, and useful in the real world
 
 A cybersecurity threat intelligence dashboard built with:
 
-- Python and FastAPI
-- PostgreSQL and SQLAlchemy
-- Docker
-- Pytest
-- Public threat feeds
-- Discord alert notifications
-
-ThreatWatch demonstrates API design, database integration, automated testing, environment-based configuration, and security-focused documentation.
+| Backend | Data and infrastructure | Quality |
+|---|---|---|
+| Python · FastAPI | PostgreSQL · SQLAlchemy | Pytest |
+| REST APIs | Docker · Linux | Security-focused docs |
+| Threat-feed processing | Discord alerts | Environment-based config |
 
 ## Current focus
 
@@ -27,16 +35,26 @@ ThreatWatch demonstrates API design, database integration, automated testing, en
 - Testing and maintainable project structure
 - Linux, Git, and developer workflows
 
-## Tools I work with
+## Toolkit
 
-`Python` · `Java` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `Pytest` · `Docker` · `Git` · `Linux`
+<p>
+<img src="https://img.shields.io/badge/Python-07111F?style=flat-square&logo=python&logoColor=39D98A" alt="Python">
+<img src="https://img.shields.io/badge/Java-07111F?style=flat-square&logo=openjdk&logoColor=5EA7FF" alt="Java">
+<img src="https://img.shields.io/badge/FastAPI-07111F?style=flat-square&logo=fastapi&logoColor=39D98A" alt="FastAPI">
+<img src="https://img.shields.io/badge/PostgreSQL-07111F?style=flat-square&logo=postgresql&logoColor=5EA7FF" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Docker-07111F?style=flat-square&logo=docker&logoColor=5EA7FF" alt="Docker">
+<img src="https://img.shields.io/badge/Linux-07111F?style=flat-square&logo=linux&logoColor=EAF2F8" alt="Linux">
+<img src="https://img.shields.io/badge/Git-07111F?style=flat-square&logo=git&logoColor=F28B66" alt="Git">
+</p>
 
-## A little about how I work
+## How I work
 
-I like taking a project from idea to something that can be built, tested, documented, and explained clearly.
+I take projects from idea to something that can be built, tested, documented, and explained clearly.
 
-My current goal is to build a portfolio that shows practical engineering ability across backend systems, security, and cloud-oriented development.
+My goal is to build a portfolio that shows practical engineering ability across backend systems, security, and cloud-oriented development.
 
----
+<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Tazio0-181717?logo=github)](https://github.com/Tazio0)
+<sub>Build carefully. Test honestly. Keep learning.</sub>
+
+</div>
