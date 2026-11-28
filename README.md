@@ -1,38 +1,43 @@
-# Hi, I'm Tazio Petersen
+# Hey, I'm Tazio 👋
 
-I'm a Software Development student at WeThinkCode_ in Cape Town, focused on backend development, cloud, and cybersecurity.
+I'm a Software Development student at **WeThinkCode_** in Cape Town, focused on backend engineering, cloud systems, and cybersecurity.
 
-I'm currently building **ThreatWatch**, a cybersecurity-focused threat intelligence dashboard that works with public threat feeds, backend APIs, PostgreSQL, Docker, and automated tests.
+I enjoy building software that is secure, testable, and useful in the real world.
 
-## What I'm focused on
+## What I'm building
 
-- Backend development with Python, FastAPI, Java, and SQL
-- Cybersecurity fundamentals and threat intelligence
-- Testing, clean project structure, and maintainable code
-- Docker, Linux, Git, and developer workflows
-- Building portfolio projects that prove real-world ability
+### [ThreatWatch](https://github.com/Tazio0/threatwatch)
 
-## Featured Project
+A cybersecurity threat intelligence dashboard built with:
 
-### ThreatWatch
-
-ThreatWatch is a cybersecurity-focused threat intelligence dashboard built with Python, FastAPI, PostgreSQL, Docker, and Pytest.
-
-It demonstrates:
-- Public threat feed processing
-- Backend API design
-- Database integration
+- Python and FastAPI
+- PostgreSQL and SQLAlchemy
+- Docker
+- Pytest
+- Public threat feeds
 - Discord alert notifications
-- Testing with Pytest
-- Environment-based configuration
-- Security-focused project documentation
 
-Repository: https://github.com/Tazio0/threatwatch
+ThreatWatch demonstrates API design, database integration, automated testing, environment-based configuration, and security-focused documentation.
 
-## Tech I'm working with
+## Current focus
 
-Python · Java · FastAPI · PostgreSQL · SQLAlchemy · Pytest · Docker · Git · Linux · GitHub
+- Backend development with Python, Java, FastAPI, and SQL
+- Cybersecurity fundamentals and threat intelligence
+- Cloud and containerised development
+- Testing and maintainable project structure
+- Linux, Git, and developer workflows
 
-## Current goal
+## Tools I work with
 
-I'm building a portfolio that proves I can design, build, test, document, and explain real software systems.
+`Python` · `Java` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `Pytest` · `Docker` · `Git` · `Linux`
+
+## A little about how I work
+
+I like taking a project from idea to something that can be built, tested, documented, and explained clearly.
+
+My current goal is to build a portfolio that shows practical engineering ability across backend systems, security, and cloud-oriented development.
+
+---
+
+[![GitHub](https://img.shields.io/badge/GitHub-Tazio0-181717?logo=github)](https://github.com/Tazio0)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/)
