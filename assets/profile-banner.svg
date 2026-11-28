@@ -1,6 +1,27 @@
-<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="1200" height="240" rx="16" fill="#EEEEEE"/>
-<path d="M72 188H1128" stroke="#111111" stroke-opacity=".18"/>
-<text x="72" y="104" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="600">Tazio Petersen</text>
-<text x="74" y="146" fill="#555555" font-family="Arial, Helvetica, sans-serif" font-size="18">backend · cybersecurity · cloud</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-labelledby="t d"><title id="t">Tazio Petersen</title><desc id="d">A monochrome portfolio cover with a custom TP printer’s mark.</desc>
+<rect x="0" y="0" width="1040" height="300" fill="#eeeeee"/>
+<text x="40" y="36" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="14" fill="#191919" letter-spacing="2.0">TAZIO0  /  SOFTWARE NOTEBOOK</text>
+<text x="999" y="36" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="14" fill="#191919" text-anchor="end" letter-spacing="1.7">CAPE TOWN, ZA</text>
+<line x1="40" y1="51" x2="1000" y2="51" stroke="#191919" stroke-width="1.25"/>
+<text x="36" y="145" font-family="Georgia, 'DejaVu Serif', serif" font-size="91" letter-spacing="-4.5" fill="#191919">Tazio</text>
+<text x="36" y="231" font-family="Georgia, 'DejaVu Serif', serif" font-size="102" letter-spacing="-5" fill="#191919">Petersen</text>
+<line x1="661" y1="70" x2="661" y2="240" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="697" y1="77" x2="705" y2="77" stroke="#aaaaaa" stroke-width="1"/><line x1="701" y1="73" x2="701" y2="81" stroke="#aaaaaa" stroke-width="1"/>
+<line x1="977" y1="77" x2="985" y2="77" stroke="#aaaaaa" stroke-width="1"/><line x1="981" y1="73" x2="981" y2="81" stroke="#aaaaaa" stroke-width="1"/>
+<line x1="697" y1="232" x2="705" y2="232" stroke="#aaaaaa" stroke-width="1"/><line x1="701" y1="228" x2="701" y2="236" stroke="#aaaaaa" stroke-width="1"/>
+<line x1="977" y1="232" x2="985" y2="232" stroke="#aaaaaa" stroke-width="1"/><line x1="981" y1="228" x2="981" y2="236" stroke="#aaaaaa" stroke-width="1"/>
+<g transform="translate(717 86)">
+<path d="M0 0H100V26H65V118H35V26H0Z M105 0H160C188 0 205 15 205 40C205 66 186 82 159 82H135V118H105Z M135 26V56H158C168 56 175 50 175 41C175 31 169 26 158 26Z" fill="#eeeeee" fill-rule="evenodd" stroke="#191919" stroke-width="1.4" transform="translate(24,22.4)"/>
+<path d="M0 0H100V26H65V118H35V26H0Z M105 0H160C188 0 205 15 205 40C205 66 186 82 159 82H135V118H105Z M135 26V56H158C168 56 175 50 175 41C175 31 169 26 158 26Z" fill="#eeeeee" fill-rule="evenodd" stroke="#191919" stroke-width="1.4" transform="translate(21,19.599999999999998)"/>
+<path d="M0 0H100V26H65V118H35V26H0Z M105 0H160C188 0 205 15 205 40C205 66 186 82 159 82H135V118H105Z M135 26V56H158C168 56 175 50 175 41C175 31 169 26 158 26Z" fill="#eeeeee" fill-rule="evenodd" stroke="#191919" stroke-width="1.4" transform="translate(18,16.799999999999997)"/>
+<path d="M0 0H100V26H65V118H35V26H0Z M105 0H160C188 0 205 15 205 40C205 66 186 82 159 82H135V118H105Z M135 26V56H158C168 56 175 50 175 41C175 31 169 26 158 26Z" fill="#eeeeee" fill-rule="evenodd" stroke="#191919" stroke-width="1.4" transform="translate(15,14)"/>
+<path d="M0 0H100V26H65V118H35V26H0Z M105 0H160C188 0 205 15 205 40C205 66 186 82 159 82H135V118H105Z M135 26V56H158C168 56 175 50 175 41C175 31 169 26 158 26Z" fill="#eeeeee" fill-rule="evenodd" stroke="#191919" stroke-width="1.4" transform="translate(12,11.2)"/>
+<path d="M0 0H100V26H65V118H35V26H0Z M105 0H160C188 0 205 15 205 40C205 66 186 82 159 82H135V118H105Z M135 26V56H158C168 56 175 50 175 41C175 31 169 26 158 26Z" fill="#eeeeee" fill-rule="evenodd" stroke="#191919" stroke-width="1.4" transform="translate(9,8.399999999999999)"/>
+<path d="M0 0H100V26H65V118H35V26H0Z M105 0H160C188 0 205 15 205 40C205 66 186 82 159 82H135V118H105Z M135 26V56H158C168 56 175 50 175 41C175 31 169 26 158 26Z" fill="#eeeeee" fill-rule="evenodd" stroke="#191919" stroke-width="1.4" transform="translate(6,5.6)"/>
+<path d="M0 0H100V26H65V118H35V26H0Z M105 0H160C188 0 205 15 205 40C205 66 186 82 159 82H135V118H105Z M135 26V56H158C168 56 175 50 175 41C175 31 169 26 158 26Z" fill="#eeeeee" fill-rule="evenodd" stroke="#191919" stroke-width="1.4" transform="translate(3,2.8)"/>
+<path d="M0 0H100V26H65V118H35V26H0Z M105 0H160C188 0 205 15 205 40C205 66 186 82 159 82H135V118H105Z M135 26V56H158C168 56 175 50 175 41C175 31 169 26 158 26Z" fill="#191919" fill-rule="evenodd" stroke="#191919" stroke-width="1.4" transform="translate(0,0)"/>
+</g>
+<line x1="40" y1="253" x2="1000" y2="253" stroke="#191919" stroke-width="1.25"/>
+<text x="40" y="280" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="14" fill="#191919" letter-spacing="1.45">BACKEND SYSTEMS   /   SECURITY ENGINEERING</text>
+<text x="1000" y="280" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="14" fill="#191919" text-anchor="end" letter-spacing="1.45">PORTFOLIO   ·   TP</text>
 </svg>

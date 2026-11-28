@@ -1,26 +1,32 @@
-<img src="./assets/profile-banner.svg" alt="Tazio Petersen — backend development, cybersecurity and cloud" width="100%">
+<img src="./assets/profile-banner.svg" alt="Tazio Petersen · Cape Town · Backend systems and security engineering" width="100%">
 
-I’m a software development student at **WeThinkCode_** in Cape Town. I build backend services and security tools. Two questions behind my recent projects: how do you spot an unexpected process on Linux, and how do you check that a wallet signed the transfer its owner approved?
+I’m Tazio, a software development student at **WeThinkCode_** in Cape Town. I like questions that code can answer with evidence: which process launched this shell? Did the wallet sign exactly what the user approved?
 
 ## Tech stack
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages | Python · Java · TypeScript · SQL |
-| Backend & data | FastAPI · Node.js · PostgreSQL · SQLAlchemy |
-| Systems & tooling | Linux · eBPF · Docker Compose · Git |
-| Testing & CI | pytest · Vitest · GitHub Actions |
+| **Languages** | Python · Java · TypeScript · SQL |
+| **Backend & data** | FastAPI · Node.js · PostgreSQL · SQLAlchemy |
+| **Systems & tooling** | Linux · eBPF · Docker Compose · Git |
+| **Testing & CI** | pytest · Vitest · GitHub Actions |
 
-## Selected projects
+## Selected work
 
-### [Lineage](https://github.com/Tazio0/lineage)
-
-A Linux security tool that flags unusual parent–child process relationships, such as a web server starting a shell. An eBPF probe records process launches; a Python module classifies them and can be tested without kernel access.
-
-### [SolGuard](https://github.com/layhadarries/Dev3Proj/tree/main)
-
-A team project for verifying SOL transfers on Solana Devnet. My part is [server-side verification](https://github.com/layhadarries/Dev3Proj/blob/main/docs/SECURITY_API.md): checking the signed transaction against the approved transfer and tracking its outcome when the network response is unclear.
-
-### [Nulltrace](https://github.com/Tazio0/nulltrace)
-
-A threat intelligence dashboard with a focus on South Africa. The React prototype uses demo data to show how an analyst reviews indicators on a map. The Python backend includes feed ingestors, SQLAlchemy models and pytest tests.
+<table>
+<tr>
+<td width="128"><a href="https://github.com/Tazio0/lineage"><img src="./assets/lineage.svg" width="120" alt="01 / Process"></a></td>
+<td><strong><a href="https://github.com/Tazio0/lineage">Lineage</a></strong><br>
+When a Linux service starts a shell, the parent process matters. Lineage captures process launches with eBPF and uses Python to flag unusual parent–child pairs. Its classification logic can be tested without a running kernel probe.</td>
+</tr>
+<tr>
+<td width="128"><a href="https://github.com/layhadarries/Dev3Proj/tree/main"><img src="./assets/solguard.svg" width="120" alt="02 / Verify"></a></td>
+<td><strong><a href="https://github.com/layhadarries/Dev3Proj/tree/main">SolGuard</a></strong><br>
+A transaction firewall for Solana Devnet. I worked on the <a href="https://github.com/layhadarries/Dev3Proj/blob/main/docs/SECURITY_API.md">server-side checks</a>: verify what the wallet signed against what the user approved, then track the outcome if the network goes quiet after submission.</td>
+</tr>
+<tr>
+<td width="128"><a href="https://github.com/Tazio0/nulltrace"><img src="./assets/nulltrace.svg" width="120" alt="03 / Signal"></a></td>
+<td><strong><a href="https://github.com/Tazio0/nulltrace">Nulltrace</a></strong><br>
+A threat intelligence dashboard with a South African focus. The React prototype lets you explore indicators on a map using demo data. The Python backend has feed ingestors, SQLAlchemy models and tests for both.</td>
+</tr>
+</table>
