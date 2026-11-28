@@ -6,13 +6,6 @@ I’m Tazio, a junior software developer based in Cape Town. I build APIs and Li
 
 <img src="./assets/tech-stack.svg" alt="Monochrome illustrated map of my languages, backend, systems, and testing tools" width="100%">
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | Python · Java · TypeScript · SQL |
-| **Backend & data** | FastAPI · Node.js · PostgreSQL · SQLAlchemy |
-| **Systems & tooling** | Linux · eBPF · Docker Compose · Git |
-| **Testing & CI** | pytest · Vitest · GitHub Actions |
-
 ## Selected work
 
 <table>
