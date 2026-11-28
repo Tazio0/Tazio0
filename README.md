@@ -1,6 +1,6 @@
 <img src="./assets/profile-banner.svg" alt="Tazio Petersen · Cape Town · Backend systems and security engineering" width="100%">
 
-I’m Tazio, a software development student at **WeThinkCode_** in Cape Town. I like questions that code can answer with evidence: which process launched this shell? Did the wallet sign exactly what the user approved?
+I’m Tazio, a junior software developer based in Cape Town. I build APIs and Linux tools with Python. I’m also into product design, especially interfaces inspired by physical hardware.
 
 ## Tech stack
 
