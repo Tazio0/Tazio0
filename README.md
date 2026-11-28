@@ -40,4 +40,3 @@ My current goal is to build a portfolio that shows practical engineering ability
 ---
 
 [![GitHub](https://img.shields.io/badge/GitHub-Tazio0-181717?logo=github)](https://github.com/Tazio0)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/)
