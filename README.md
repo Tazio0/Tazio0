@@ -1,38 +1,41 @@
-# Hi, I'm Tazio Petersen
+<div align="center">
 
-I'm a Software Development student at WeThinkCode_ in Cape Town, focused on backend development, cloud, and cybersecurity.
+<img src="./assets/profile-banner.svg" alt="Tazio Petersen" width="100%">
 
-I'm currently building **ThreatWatch**, a cybersecurity-focused threat intelligence dashboard that works with public threat feeds, backend APIs, PostgreSQL, Docker, and automated tests.
+</div>
 
-## What I'm focused on
+## About
 
-- Backend development with Python, FastAPI, Java, and SQL
-- Cybersecurity fundamentals and threat intelligence
-- Testing, clean project structure, and maintainable code
-- Docker, Linux, Git, and developer workflows
-- Building portfolio projects that prove real-world ability
+I'm a Software Development student at **WeThinkCode_** in Cape Town, focused on backend development, cybersecurity, and cloud systems.
 
-## Featured Project
+I build software that is secure, testable, and clear.
 
-### ThreatWatch
+## Featured project
 
-ThreatWatch is a cybersecurity-focused threat intelligence dashboard built with Python, FastAPI, PostgreSQL, Docker, and Pytest.
+### [ThreatWatch](https://github.com/Tazio0/threatwatch)
 
-It demonstrates:
-- Public threat feed processing
-- Backend API design
-- Database integration
-- Discord alert notifications
-- Testing with Pytest
-- Environment-based configuration
-- Security-focused project documentation
+A threat intelligence dashboard built with Python, FastAPI, PostgreSQL, Docker, and Pytest.
 
-Repository: https://github.com/Tazio0/threatwatch
+It includes public threat-feed processing, backend APIs, Discord alerts, automated tests, and security-focused documentation.
 
-## Tech I'm working with
+## Current focus
 
-Python · Java · FastAPI · PostgreSQL · SQLAlchemy · Pytest · Docker · Git · Linux · GitHub
+- Backend systems
+- Cybersecurity and threat intelligence
+- Cloud and containerised development
+- Testing and maintainable code
+- Linux and developer workflows
 
-## Current goal
+## Tools
 
-I'm building a portfolio that proves I can design, build, test, document, and explain real software systems.
+Python · Java · FastAPI · PostgreSQL · SQLAlchemy · Pytest · Docker · Git · Linux
+
+## Approach
+
+I like taking a project from idea to something that can be built, tested, documented, and explained clearly.
+
+<div align="center">
+
+<sub>Build carefully. Test honestly. Keep learning.</sub>
+
+</div>
